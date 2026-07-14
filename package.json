@@ -17,18 +17,19 @@
     "node": ">=22.13.0"
   },
   "dependencies": {
-    "@mastra/core": "^1.50.0",
-    "@mastra/duckdb": "^1.5.0",
+    "@mastra/core": "^1.50.1",
+    "@mastra/duckdb": "^1.5.1",
+    "@mastra/editor": "^0.13.6",
     "@mastra/evals": "^1.5.1",
     "@mastra/libsql": "^1.15.1",
     "@mastra/loggers": "^1.2.0",
-    "@mastra/memory": "^1.22.1",
+    "@mastra/memory": "^1.22.2",
     "@mastra/observability": "^1.16.0",
     "zod": "^4.4.3"
   },
   "devDependencies": {
     "@types/node": "^26.1.0",
-    "mastra": "^1.18.1",
+    "mastra": "^1.18.2",
     "typescript": "^6.0.3"
   }
 }
